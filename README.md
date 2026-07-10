@@ -53,18 +53,5 @@ python "weather analyzer code.py" --input data/sample_weather.csv --output repor
 
 Adjust flags as implemented in the script.
 
-## Contributing
-- Improvements, bug fixes, and feature requests are welcome. Open an issue or submit a PR with a clear description and tests/examples when relevant.
-
-## License
-Specify a license for the project (e.g. MIT). If you want, I can add a `LICENSE` file.
-
 ## Author
-Your name or contact info here.
-
----
-
-If you'd like, I can:
-- add a `requirements.txt` if the script needs packages,
-- update the script to accept CLI args (`--input`, `--output`), or
-- create a small sample data file and example outputs.
+Sarthak kumar
